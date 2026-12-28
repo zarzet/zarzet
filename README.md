@@ -1,52 +1,40 @@
-<div align="center">
+<p align="center">
+<picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/hi-dark.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hi-phone-dark.webp">
+  <source media="(max-width: 640px)" srcset="assets/hi-phone-light.webp">
+  <img src="assets/hi-light.webp" width="100%" alt="zarz. I make apps for music. Mobile development, AI and mechatronics.">
+</picture>
+</p>
 
-  <a href="https://github.com/zarzet">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=435&lines=Hi+There!+I'm+Zarz+Eleutherius;Mechatronics+%26+AI+Student;Creator+of+SpotiFLAC-Mobile" alt="Typing SVG" />
-  </a>
+<p align="center">
+<a href="https://github.com/mornyeapp/Mornye"><picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/mornye-dark.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/mornye-phone-dark.webp">
+  <source media="(max-width: 640px)" srcset="assets/mornye-phone-light.webp">
+  <img src="assets/mornye-light.webp" width="100%" alt="Mornye, a player for your own music. Android and iPhone, free and open source.">
+</picture></a>
+</p>
 
-  <br>
+<p align="center">
+<a href="https://github.com/mornyeapp/Mornye-Desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/desktop-dark.webp"><img src="assets/desktop-light.webp" width="50%" alt="Mornye Desktop"></picture></a><a href="https://github.com/mornyeapp/Mornye-Extension"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/extensions-dark.webp"><img src="assets/extensions-light.webp" width="50%" alt="Mornye extensions"></picture></a>
+</p>
 
-  <p>
-    Focusing on <b>Mobile Development</b> (Kotlin/Flutter), <b>Artificial Intelligence</b>, and <b>Mechatronic Systems</b>.<br>
-    Currently scaling up my main project below 👇
-  </p>
+<p align="center">
+<a href="https://github.com/mornyeapp/Mornye-Python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/python-dark.webp"><img src="assets/python-light.webp" width="50%" alt="Mornye Python: pip install mornye"></picture></a><a href="https://zarz.moe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/site-dark.webp"><img src="assets/site-light.webp" width="50%" alt="zarz.moe"></picture></a>
+</p>
 
-  <br>
+<p align="center">
+<picture>
+  <source media="(min-width: 641px) and (prefers-color-scheme: dark)" srcset="assets/skills-dark.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-phone-dark.webp">
+  <source media="(max-width: 640px)" srcset="assets/skills-phone-light.webp">
+  <img src="assets/skills-light.webp" width="100%" alt="What I build with: Flutter, Kotlin, Swift, Rust, Python, C++, Go, Next.js, Supabase, Google Cloud, Linux, Git.">
+</picture>
+</p>
 
-  <a href="https://github.com/zarzet/SpotiFLAC-Mobile">
-    <img width="48%" src="https://socialify.git.ci/zarzet/SpotiFLAC-Mobile/image?description=1&font=Inter&language=1&name=1&owner=1&pattern=Circuit%20Board&theme=Dark" alt="SpotiFLAC-Mobile" />
-  </a>
-
-  <br><br>
-
-  <table align="center" border="0" cellpadding="0" cellspacing="0">
-    <tr>
-      <td valign="top">
-        <img height="170px" src="https://github-readme-activity-graph.vercel.app/graph?username=zarzet&theme=tokyonight&hide_border=true&area=true" />
-      </td>
-    </tr>
-  </table>
-
-  <br>
-
-  <h3>Arsenal & Tech Stack</h3>
-  <img src="https://skillicons.dev/icons?i=flutter,python,next,cpp,go,supabase,gcp,git,linux,androidstudio,kotlin,swift&theme=dark&perline=12" />
-
-  <br><br>
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/zarzet/zarzet/blob/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/zarzet/zarzet/blob/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://github.com/zarzet/zarzet/blob/output/github-contribution-grid-snake.svg">
-  </picture>
-
-  <br><br>
-
-  <a href="https://github.com/zarzet?tab=repositories">
-    <img src="https://img.shields.io/badge/Browse%20My-Repositories-38BDF8?style=for-the-badge&logo=github&logoColor=black">
-  </a>
-  <a href="mailto:zarzeu@proton.me">
-    <img src="https://img.shields.io/badge/Email-Me-gray?style=for-the-badge&logo=gmail">
-  </a>
-
-</div>
+<p align="center">
+<a href="https://github.com/zarzet?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.webp"><img src="assets/projects-light.webp" height="46" alt="Repositories"></picture></a>
+<a href="mailto:zarzeu@proton.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.webp"><img src="assets/email-light.webp" height="46" alt="Email"></picture></a>
+<a href="https://ko-fi.com/zarzet"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kofi-dark.webp"><img src="assets/kofi-light.webp" height="46" alt="Support on Ko-fi"></picture></a>
+</p>
